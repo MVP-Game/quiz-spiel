@@ -1,68 +1,67 @@
-import { supabase } from "@/lib/supabase";
+import { getDynamicQuestion } from "@/lib/dynamicQuestions";
+import { notFound } from "next/navigation";
 
-type Props = {
-  params: Promise<{
-    id: string;
-  }>;
-};
-
-export default async function QuestionPage({ params }: Props) {
+export default async function QuestionPage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
   const { id } = await params;
+  const question = getDynamicQuestion(Number(id));
 
-  const { data: question, error } = await supabase
-    .from("questions")
-    .select("*")
-    .eq("id", id)
-    .single();
-
-  if (error || !question) {
-    return (
-      <main className="min-h-screen flex items-center justify-center p-6">
-        <div className="max-w-md w-full rounded-2xl border p-6">
-          <h1 className="text-2xl font-bold">
-            Karte nicht gefunden
-          </h1>
-
-          <p className="mt-2 text-gray-500">
-            Die Karte #{id} existiert nicht.
-          </p>
-        </div>
-      </main>
-    );
+  if (!question) {
+    notFound();
   }
 
+  const chatGptUrl =
+    "https://chatgpt.com/?q=" +
+    encodeURIComponent(question.prompt);
+
   return (
-    <main className="min-h-screen flex items-center justify-center p-6">
-      <div className="max-w-md w-full rounded-2xl border p-6 shadow-sm">
-        <p className="text-sm font-semibold uppercase tracking-wide">
-          Live-Quiz
+    <main className="min-h-screen bg-neutral-950 text-white flex items-center justify-center p-6">
+      <div className="w-full max-w-md space-y-6">
+
+        <p className="text-sm uppercase tracking-widest text-green-400">
+          Fußball-Quiz
         </p>
 
-        <p className="text-sm text-gray-500 mt-2">
-          Karte #{question.id}
+        <p className="text-sm text-neutral-400">
+          {question.category} · {question.difficulty}
         </p>
 
-        <h1 className="text-2xl font-bold mt-4">
+        <h1 className="text-3xl font-bold">
           {question.question}
         </h1>
 
-<div className="mt-8 rounded-xl bg-gray-100 p-4 text-gray-900">
-  <p className="font-semibold">
-    Antwort
-  </p>
+        <p className="text-neutral-400">
+          Die Antwort auf diese Frage kann sich ändern.
+          Ermittle deshalb die aktuelle Antwort.
+        </p>
 
-  <p className="mt-2">
-    {question.answer}
-  </p>
-</div>
+        <a
+          href={chatGptUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block rounded-xl bg-green-500 p-4 text-center font-bold text-black"
+        >
+          Antwort mit KI ermitteln
+        </a>
 
-<p className="text-xs text-gray-500 mt-6">
-  Quelle: {question.source}
-</p>
+        <a
+          href={question.sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block rounded-xl border border-neutral-600 p-4 text-center"
+        >
+          Offizielle Quelle öffnen
+        </a>
 
-<p className="text-xs text-gray-500 mt-1">
-  Aktualisiert: {question.updated_at}
-</p>
+        <p className="text-center text-xs text-neutral-500">
+          Quelle: {question.sourceName}
+          <br />
+          KI-Antworten können Fehler enthalten.
+        </p>
+
       </div>
     </main>
   );
