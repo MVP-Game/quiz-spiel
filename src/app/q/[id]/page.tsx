@@ -1,6 +1,7 @@
 
 import { getDynamicQuestion } from "@/lib/dynamicQuestions";
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import CopyQuestionButton from "./CopyQuestionButton";
 
 export default async function QuestionPage({
@@ -196,6 +197,36 @@ export default async function QuestionPage({
           <p className="text-center text-xs text-[#68736b]">
             KI-Antworten können Fehler enthalten.
           </p>
+
+          {/* Weitere Karte aufrufen */}
+
+          <div className="border-t border-[#b39743]/50 pt-5">
+
+            <Link
+              href="/"
+              className="flex items-center justify-center gap-3 rounded-lg bg-[#163d30] p-4 text-center font-medium text-white transition-colors hover:bg-[#245441]"
+            >
+
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 12H5" />
+                <path d="M12 19L5 12L12 5" />
+              </svg>
+
+              Weitere Karte aufrufen
+
+            </Link>
+
+          </div>
 
         </div>
 
