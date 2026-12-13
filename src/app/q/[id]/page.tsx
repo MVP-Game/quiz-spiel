@@ -157,7 +157,7 @@ export default async function QuestionPage({
 
           </a>
 
-          {/* Offizielle Quelle */}
+          {/* Quelle */}
 
           <a
             href={question.sourceUrl}
@@ -182,7 +182,7 @@ export default async function QuestionPage({
               <path d="M19 13V19H5V5H11" />
             </svg>
 
-            Offizielle Quelle öffnen
+            Quelle öffnen
 
           </a>
 

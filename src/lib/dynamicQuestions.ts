@@ -14,7 +14,7 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Wer ist aktuell Tabellenführer der 1. Fußball-Bundesliga der Männer?",
     "category": "Bundesliga",
     "difficulty": "leicht",
-    "prompt": "Wer ist aktuell Tabellenführer der 1. Fußball-Bundesliga der Männer? Recherchiere jetzt im Internet. Nutze die offizielle DFL-Tabelle nach beendeten Spielen. Nenne Platz 1 und Punkte nach offizieller Sortierung. In der Sommerpause gilt die Abschlusstabelle bis zum ersten beendeten Spiel der neuen Saison. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Wer ist aktuell Tabellenführer der 1. Fußball-Bundesliga der Männer? Recherchiere jetzt im Internet. Lies Platz 1 der DFL-Gesamttabelle der Männer nach Abpfiff. Bis zum ersten beendeten Spiel gilt die letzte Abschlusstabelle. Sind Verein und Rang eindeutig, antworte auch bei abweichenden Verfolgerwerten. Nenne Punkte nur mit Spielzahl. Prüfe zuerst https://www.bundesliga.com/de/bundesliga/tabelle und verlinke die konkrete Tabelle statt einer Startseite. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "Bundesliga · Tabelle",
     "sourceUrl": "https://www.bundesliga.com/de/bundesliga/tabelle"
   },
@@ -77,7 +77,7 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welcher Verein hat historisch die meisten Bundesligaspiele absolviert?",
     "category": "Bundesliga",
     "difficulty": "mittel",
-    "prompt": "Welcher Verein hat historisch die meisten Bundesligaspiele absolviert? Recherchiere jetzt im Internet. Prüfe in der DFL-Rekordliste ab 1963/64 die Erstligaspiele der Männer je Klub. Gleiche das Zähldatum mit dem neuesten Spieltag ab. Keine Relegation. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welcher Verein hat historisch die meisten Bundesligaspiele absolviert? Recherchiere jetzt im Internet. Nutze den DFL-Vereinsrekord seit 1963/64 ohne Relegation. Gesucht ist nur der Klub. Gib die Spielzahl nur als datierten Quellenstand an. Keine Hochrechnung und kein Verzicht wegen einer veralteten Zahl bei eindeutigem Rekordhalter. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "Bundesliga · Rekorde",
     "sourceUrl": "https://www.bundesliga.com/de/bundesliga/news/rekorde-tore-meisterschaft-historie-bestmarken-spieler-meiste-3235"
   },
@@ -240,8 +240,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Champions League",
     "difficulty": "leicht",
     "prompt": "Welcher Verein gewann die letzte vollständig abgeschlossene UEFA Champions League der Männer? Recherchiere jetzt im Internet. Ermittle bei der UEFA das jüngste beendete Finale. Nenne Sieger und Finalgegner, nicht den Tabellenführer der laufenden Ligaphase. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "UEFA · Siegerliste",
-    "sourceUrl": "https://www.uefa.com/uefachampionsleague/history/winners/"
+    "sourceName": "UEFA · Saisonarchiv",
+    "sourceUrl": "https://de.uefa.com/uefachampionsleague/history/"
   },
   {
     "id": 81,
@@ -267,8 +267,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Champions League",
     "difficulty": "leicht",
     "prompt": "Welcher Verein gewann die UEFA Champions League der Männer in der vorletzten vollständig abgeschlossenen Saison? Recherchiere jetzt im Internet. Sortiere die beendeten UEFA-Finals rückwärts nach Datum. Nenne Sieger und Jahr des zweiten Eintrags. Überspringe die laufende Saison. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "UEFA · Siegerliste",
-    "sourceUrl": "https://www.uefa.com/uefachampionsleague/history/winners/"
+    "sourceName": "UEFA · Saisonarchiv",
+    "sourceUrl": "https://de.uefa.com/uefachampionsleague/history/"
   },
   {
     "id": 90,
@@ -419,7 +419,7 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welcher Verein steht aktuell auf Platz eins der Premier League?",
     "category": "Premier League",
     "difficulty": "leicht",
-    "prompt": "Welcher Verein steht aktuell auf Platz eins der Premier League? Recherchiere jetzt im Internet. Nutze die offizielle englische Premier League der Männer nach dem jüngsten Abpfiff. Lies Rang eins und Punkte laut offizieller Sortierung. Bis zum ersten beendeten Spiel der neuen Saison gilt die vorige Abschlusstabelle. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welcher Verein steht aktuell auf Platz eins der Premier League? Recherchiere jetzt im Internet. Prüfe Rang 1 der Premier League der Männer nach Abpfiff. Nur Gesamttabelle, nie Home oder Away. Vor Saisonstart gilt die letzte Abschlusstabelle. Bei veraltetem Ligastand vergleiche zwei aktuelle vollständige Tabellen, etwa Sky Sports und BBC. Punkte nur mit Spielzahl. Prüfe zuerst https://www.premierleague.com/en/tables und verlinke die konkrete Tabelle statt einer Startseite. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "Premier League · Tabelle",
     "sourceUrl": "https://www.premierleague.com/en/tables"
   },
@@ -447,8 +447,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Premier League",
     "difficulty": "mittel",
     "prompt": "Welche Vereine stiegen zur laufenden Premier-League-Saison aus der Championship auf? Recherchiere jetzt im Internet. Prüfe bei Premier League und EFL alle bestätigten Aufsteiger in die englische Männerliga einschließlich Play-off-Sieger. Nur die laufende Saison vom ersten Abpfiff bis Saisonende. Sonst „keine laufende Saison“. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "Premier League · Tabellen mit Saisonwahl",
-    "sourceUrl": "https://www.premierleague.com/en/tables/premier-league"
+    "sourceName": "Statz · Aufsteiger der Premier League",
+    "sourceUrl": "https://statz.ai/competitions/premier-league"
   },
   {
     "id": 150,
@@ -563,7 +563,7 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welcher Spieler hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Ligatore erzielt?",
     "category": "La Liga",
     "difficulty": "leicht",
-    "prompt": "Welcher Spieler hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Ligatore erzielt? Recherchiere jetzt im Internet. Vergleiche bei LaLiga die Spielertore der spanischen Männerliga nach beendeten Spielen. Bis zum ersten Abpfiff der neuen Saison gilt die vorherige. Keine abweichende redaktionelle Torwertung. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welcher Spieler hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Ligatore erzielt? Recherchiere jetzt im Internet. Prüfe die LaLiga-Torjäger der Männer nach Abpfiff. Bis zum ersten beendeten Spiel gilt die Vorsaison. Gleiche die offizielle Torliste mit dem neuesten Spielbericht ab. Ist der Führende eindeutig, nenne ihn auch bei abweichender Torzahl und lasse nur die Zahl offen. Prüfe zuerst https://www.laliga.com/leaderboard/todos-los-lideres?stat=total_goals_ranking&stat_competition=laliga-easports und verlinke die konkrete Tabelle statt einer Startseite. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "LaLiga · Tore",
     "sourceUrl": "https://www.laliga.com/leaderboard/todos-los-lideres?stat=total_goals_ranking&stat_competition=laliga-easports"
   },
@@ -573,15 +573,15 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "La Liga",
     "difficulty": "leicht",
     "prompt": "Welcher Verein gewann die zuletzt vollständig abgeschlossene La-Liga-Saison? Recherchiere jetzt im Internet. Suche in der offiziellen spanischen Männerliga die jüngste endgültige Abschlusstabelle. Nenne den Meister und seine Punkte, keine vorläufige Führung. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Tabelle",
-    "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
+    "sourceName": "DFB · La Liga, Saison und letzten Spieltag wählen",
+    "sourceUrl": "https://datencenter.dfb.de/competitions/2574/seasons/current/matchday"
   },
   {
     "id": 192,
     "question": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Tore erzielt?",
     "category": "La Liga",
     "difficulty": "mittel",
-    "prompt": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Tore erzielt? Recherchiere jetzt im Internet. Vergleiche bei LaLiga die insgesamt erzielten Tore aller Männerteams nach beendeten Spielen. Bis zum ersten Abpfiff der neuen Saison gilt die vorige. Keine Tore pro Spiel. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die meisten Tore erzielt? Recherchiere jetzt im Internet. Prüfe zuerst https://www.laliga.com/en-GB/laliga-easports/standing und vergleiche die Spalte GF aller Männerteams nach Abpfiff. Bis zum ersten abgeschlossenen Saisonspiel gilt die Vorsaison. Bei Sprachunterschieden wähle den jüngsten belegten Spielstand. Nenne Tore und Spielanzahl. Nenne nur die führenden Teams und keine Vermutungen zu anderen Sprachversionen. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "LaLiga · Tabelle",
     "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
   },
@@ -599,9 +599,9 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Torvorlagen gegeben?",
     "category": "La Liga",
     "difficulty": "mittel",
-    "prompt": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Torvorlagen gegeben? Recherchiere jetzt im Internet. Vergleiche die von LaLiga ausgewiesenen Assists je Spieler der spanischen Männerliga über alle Klubs am Saisonende. Keine Torbeteiligungen oder errechneten Vorlagen. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Vorlagen",
-    "sourceUrl": "https://www.laliga.com/en-GB/leaderboard/all-leaders?stat=total_assists_ranking&stat_competition=laliga-easports"
+    "prompt": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Torvorlagen gegeben? Recherchiere jetzt im Internet. Prüfe die Assists der Männer bei LaLiga mit sichtbarer Saisonangabe. Fehlt der Archivfilter, vergleiche zwei unabhängige vollständige Saisonranglisten, etwa Statz und AS. Kennzeichne Ersatzquellen. Keine Torbeteiligungen oder laufende Saison. Nur Gewinner, Zahl, Saison und Links. Keine weiteren Platzierungen. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
+    "sourceName": "LaLigaStats · Vorlagen mit Saisonwahl",
+    "sourceUrl": "https://laligastats.com/stats/assists/"
   },
   {
     "id": 201,
@@ -609,15 +609,15 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "La Liga",
     "difficulty": "mittel",
     "prompt": "Welcher Verein wurde in der zuletzt vollständig abgeschlossenen La-Liga-Saison Vizemeister? Recherchiere jetzt im Internet. Lies die zweite Position und die Punkte aus der endgültigen LaLiga-Tabelle der Männer ab. Übernimm die offizielle Reihenfolge bei Punktgleichheit. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Tabelle",
-    "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
+    "sourceName": "DFB · La Liga, Saison und letzten Spieltag wählen",
+    "sourceUrl": "https://datencenter.dfb.de/competitions/2574/seasons/current/matchday"
   },
   {
     "id": 204,
     "question": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die wenigsten Gegentore kassiert?",
     "category": "La Liga",
     "difficulty": "mittel",
-    "prompt": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die wenigsten Gegentore kassiert? Recherchiere jetzt im Internet. Prüfe die offizielle LaLiga-Tabelle der Männer nach beendeten Spielen. Vergleiche die Spalte GA für alle Teams aufsteigend, unabhängig von der Spielanzahl. Bis zum ersten Abpfiff der neuen Saison gilt die vorige. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welcher Verein hat in der zuletzt gestarteten La-Liga-Saison (auch während der Sommerpause) die wenigsten Gegentore kassiert? Recherchiere jetzt im Internet. Lies die Gesamttabelle der spanischen Männerliga bei LaLiga nach Abpfiff. Vergleiche GA aller Teams unabhängig von Spielen. Bis zum ersten beendeten Spiel gilt die Vorsaison. Nenne nur die Teams mit dem Minimum und ihren Wert. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "LaLiga · Tabelle",
     "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
   },
@@ -653,18 +653,18 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welcher Verein erzielte in der zuletzt vollständig abgeschlossenen La-Liga-Saison die beste Tordifferenz?",
     "category": "La Liga",
     "difficulty": "schwer",
-    "prompt": "Welcher Verein erzielte in der zuletzt vollständig abgeschlossenen La-Liga-Saison die beste Tordifferenz? Recherchiere anhand der offiziellen Abschlusstabelle der spanischen ersten Männerliga. Berechne die Differenz aus erzielten Toren und Gegentoren für alle Mannschaften und ermittle den höchsten Wert. Nenne den Verein, die Tordifferenz, die Saison und einen direkten Quellenlink. Nenne bei Gleichstand alle betroffenen Vereine. Antworte kurz und eindeutig auf Deutsch. Falls keine verlässlichen Daten verfügbar sind, rate nicht.",
-    "sourceName": "LaLiga · Tabelle",
-    "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
+    "prompt": "Welcher Verein erzielte in der zuletzt vollständig abgeschlossenen La-Liga-Saison die beste Tordifferenz? Recherchiere jetzt im Internet. Nutze die jüngste endgültige Gesamttabelle der spanischen ersten Männerliga von LaLiga, RFEF oder DFB-Datencenter. Prüfe Saison und Vollständigkeit. Berechne je Klub Tore minus Gegentore, vergleiche alle Werte und nenne nur das Maximum mit Rechnung. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
+    "sourceName": "DFB · La Liga, Saison und letzten Spieltag wählen",
+    "sourceUrl": "https://datencenter.dfb.de/competitions/2574/seasons/current/matchday"
   },
   {
     "id": 219,
     "question": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Paraden als Torwart verzeichnet?",
     "category": "La Liga",
     "difficulty": "schwer",
-    "prompt": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Paraden als Torwart verzeichnet? Recherchiere jetzt im Internet. Vergleiche bei LaLiga oder AS die Gesamtzahl der Paraden je Torwart der spanischen Männerliga. Keine Fangquote, Zu-null-Spiele oder reinen Elfmeterparaden. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Paraden",
-    "sourceUrl": "https://www.laliga.com/en-GB/leaderboard/all-leaders?stat=total_saves_ranking&stat_competition=laliga-easports"
+    "prompt": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Paraden als Torwart verzeichnet? Recherchiere jetzt im Internet. Vergleiche die absolute Zahl der Torwartparaden der Männer. Vorrang hat der offizielle LaLiga-Saisonrückblick (Season Recap, Saves), danach die AS-Saisonrangliste. Stimmen beide überein, ignoriere andere Zählweisen. Keine Quoten. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
+    "sourceName": "LaLigaStats · Torhüter mit Saisonwahl",
+    "sourceUrl": "https://laligastats.com/stats/goalkeepers/"
   },
   {
     "id": 222,
@@ -672,8 +672,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "La Liga",
     "difficulty": "schwer",
     "prompt": "Welcher Verein hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Unentschieden erreicht? Recherchiere jetzt im Internet. Vergleiche in der spanischen Männer-Abschlusstabelle von LaLiga für alle Teams die Zahl der Remis. Nutze die Spalte Empates oder Draws. Nicht mit Niederlagen verwechseln. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Tabelle",
-    "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing"
+    "sourceName": "DFB · La Liga, Saison und letzten Spieltag wählen",
+    "sourceUrl": "https://datencenter.dfb.de/competitions/2574/seasons/current/matchday"
   },
   {
     "id": 225,
@@ -681,8 +681,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "La Liga",
     "difficulty": "schwer",
     "prompt": "Welcher Spieler hat in der zuletzt vollständig abgeschlossenen La-Liga-Saison die meisten Spielminuten absolviert? Recherchiere jetzt im Internet. Vergleiche bei LaLiga oder AS die gesamten offiziellen Ligaminuten der Männer über alle Klubs. Keine Einsatzzahlen und keine selbst addierte Nachspielzeit. Prüfe alle Spieler mit derselben Höchstzeit. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "LaLiga · Minuten",
-    "sourceUrl": "https://www.laliga.com/en-GB/leaderboard/all-leaders?stat=total_mins_played_ranking&stat_competition=laliga-easports"
+    "sourceName": "StatMuse · La Liga, Minuten der Vorsaison",
+    "sourceUrl": "https://www.statmuse.com/fc/ask/most-minutes-played-last-season-by-footballers?l=laliga"
   },
   {
     "id": 230,
@@ -690,8 +690,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "WM & EM",
     "difficulty": "leicht",
     "prompt": "Welche Nationalmannschaft gewann die zuletzt vollständig abgeschlossene Männer-WM? Recherchiere jetzt im Internet. Lies bei der FIFA den Sieger des letzten beendeten WM-Finales ab. Bei laufender Endrunde zählt bis zum Finalabpfiff der vorige Weltmeister. Keine Klub-WM. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "FIFA · WM-Turnierarchiv",
-    "sourceUrl": "https://www.archives.fifa.com/fifa_world_cup"
+    "sourceName": "RSSSF · WM-Finals",
+    "sourceUrl": "https://www.rsssf.org/tablesw/worldcup.html"
   },
   {
     "id": 234,
@@ -699,15 +699,15 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "WM & EM",
     "difficulty": "leicht",
     "prompt": "Welche Nationalmannschaft gewann die zuletzt vollständig abgeschlossene Männer-EM? Recherchiere jetzt im Internet. Prüfe bei der UEFA das letzte abgeschlossene EURO-Finale der A-Nationalteams. Nenne Sieger und Austragungsjahr. Während einer laufenden EM gilt die vorige Ausgabe. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "UEFA · EM-Sieger",
-    "sourceUrl": "https://www.uefa.com/uefaeuro/history/winners/"
+    "sourceName": "UEFA · Alle EM-Endspiele",
+    "sourceUrl": "https://www.uefa.com/uefaeuro/history/news/0259-0e5e039dd8b6-ac24fc62a240-1000--all-the-euro-finals-scores-scorers-lineups-and-venues/"
   },
   {
     "id": 239,
     "question": "Welche Nationalmannschaft hat die meisten Männer-WM-Titel gewonnen?",
     "category": "WM & EM",
     "difficulty": "mittel",
-    "prompt": "Welche Nationalmannschaft hat die meisten Männer-WM-Titel gewonnen? Recherchiere jetzt im Internet. Vergleiche in der FIFA-Siegerliste alle Männer-Weltmeister seit 1930 nach gewonnenen Endrunden. Zähle nur beendete Turniere und nenne die Titeljahre. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welche Nationalmannschaft hat die meisten Männer-WM-Titel gewonnen? Recherchiere jetzt im Internet. Prüfe die FIFA-Siegerliste seit 1930 bis zur letzten beendeten Endrunde. Nenne nur den Rekordhalter mit Titelzahl und Titeljahren, keine Gesamttabelle. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "FIFA · WM-Titel",
     "sourceUrl": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/teams-most-wins-titles-trophies?ftag=YHF4eb9d17"
   },
@@ -717,8 +717,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "WM & EM",
     "difficulty": "mittel",
     "prompt": "Wer erzielte die meisten Tore bei der zuletzt abgeschlossenen Männer-EM-Endrunde? Recherchiere jetzt im Internet. Prüfe nach dem letzten beendeten Finale die Torschützenliste der UEFA für die Endrunde. Ohne Qualifikation und Elfmeterschießen. Gleiche Torzahlen zählen unabhängig von Vorlagen, Einsatzzeit oder Preisvergabe. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "UEFA · EM-Turnierarchiv",
-    "sourceUrl": "https://www.uefa.com/uefaeuro/history/"
+    "sourceName": "UEFA · Torschützen je EM",
+    "sourceUrl": "https://www.uefa.com/uefaeuro/history/news/0259-0e6c1891bd10-d54f17cfd501-1000--euro-top-scorers-all-time-and-for-every-tournament/"
   },
   {
     "id": 248,
@@ -734,7 +734,7 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "question": "Welche Nation hat die meisten Männer-EM-Titel gewonnen?",
     "category": "WM & EM",
     "difficulty": "mittel",
-    "prompt": "Welche Nation hat die meisten Männer-EM-Titel gewonnen? Recherchiere jetzt im Internet. Zähle alle UEFA-Europameistertitel der Männer seit 1960 nach offizieller Verbandszuordnung. Liste die Titeljahre auf. Nur abgeschlossene Endrunden. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
+    "prompt": "Welche Nation hat die meisten Männer-EM-Titel gewonnen? Recherchiere jetzt im Internet. Vergleiche die offizielle UEFA-Titelliste seit 1960 nach abgeschlossenen Endrunden. Nenne ausschließlich den Rekordhalter mit Titelzahl und Titeljahren, keine Tabelle. Antworte auf Deutsch in höchstens zwei Sätzen mit Saison oder Stand und direktem Beleglink. Nenne alle Gleichplatzierten. Ist die Kernantwort unsicher, schreibe „offen“ mit Grund. Nicht raten.",
     "sourceName": "UEFA · EM-Sieger",
     "sourceUrl": "https://www.uefa.com/uefaeuro/history/winners/"
   },
@@ -744,8 +744,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "WM & EM",
     "difficulty": "mittel",
     "prompt": "Welcher Spieler erhielt den Goldenen Ball bei der zuletzt abgeschlossenen Männer-WM? Recherchiere jetzt im Internet. Ermittle bei der FIFA die Auszeichnung für den besten Spieler der letzten vollständig beendeten WM. Verwechsle sie nicht mit dem Goldenen Schuh oder dem Ballon d’Or. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "FIFA · WM-Turnierarchiv",
-    "sourceUrl": "https://www.archives.fifa.com/fifa_world_cup"
+    "sourceName": "My Football Facts · Goldener Ball je WM",
+    "sourceUrl": "https://www.myfootballfacts.com/world-football/fifa/world-cup/fifa-all-time-world-cup/world-cup-golden-ball/"
   },
   {
     "id": 261,
@@ -771,8 +771,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "WM & EM",
     "difficulty": "schwer",
     "prompt": "Welche Nationalmannschaft kassierte bei der zuletzt vollständig abgeschlossenen Männer-EM unter den vier Halbfinalisten die wenigsten Gegentore über das gesamte Turnier? Recherchiere jetzt im Internet. Bestimme bei der UEFA die vier Halbfinalisten der letzten beendeten EURO. Vergleiche deren Gegentore vom Gruppenauftakt bis zum Ausscheiden oder Finale inklusive Verlängerung. Ohne Elfmeterschießen. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "UEFA · EM-Turnierarchiv",
-    "sourceUrl": "https://www.uefa.com/uefaeuro/history/"
+    "sourceName": "RSSSF · EM-Ergebnisse je Turnier",
+    "sourceUrl": "https://www.rsssf.org/tablese/eurochamp.html"
   },
   {
     "id": 276,
@@ -780,8 +780,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Allgemein, Regeln & Geschichte",
     "difficulty": "leicht",
     "prompt": "Wie viele reguläre Auswechslungen pro Mannschaft erlauben die aktuell geltenden IFAB-Regeln in offiziellen Erwachsenenwettbewerben maximal, wenn der Wettbewerb das Maximum ausschöpft? Recherchiere jetzt im Internet. Lies die am Spieltag wirksame IFAB-Regel 3 für den regulären Spitzenfußball der Erwachsenen. Trenne Spielerzahl und Wechselfenster. Keine zusätzlichen Wechsel wegen Verlängerung oder Gehirnerschütterung. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "IFAB · Regel 3",
-    "sourceUrl": "https://www.theifab.com/laws/latest/the-players/"
+    "sourceName": "IFAB · Regel 3 auf Deutsch",
+    "sourceUrl": "https://www.theifab.com/de/laws/latest/the-players/"
   },
   {
     "id": 282,
@@ -789,8 +789,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Allgemein, Regeln & Geschichte",
     "difficulty": "mittel",
     "prompt": "Wer gewann den zuletzt tatsächlich verliehenen Ballon d’Or der Männer? Recherchiere jetzt im Internet. Prüfe die jüngste erfolgte Preisverleihung bei France Football oder UEFA. Keine Kandidatenlisten, Prognosen oder FIFA-The-Best-Preise. Nenne das Preisjahr. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "Ballon d’Or · Preisportal",
-    "sourceUrl": "https://ballondor.com/"
+    "sourceName": "France Football · Siegerliste",
+    "sourceUrl": "https://www.francefootball.fr/ballon-d-or/palmares/"
   },
   {
     "id": 288,
@@ -798,8 +798,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Allgemein, Regeln & Geschichte",
     "difficulty": "mittel",
     "prompt": "Bei welchen drei Spielfortsetzungen liegt nach den aktuell geltenden IFAB-Regeln kein Abseitsvergehen vor, wenn ein Spieler den Ball direkt erhält? Recherchiere jetzt im Internet. Lies bei IFAB die am Spieltag wirksame Regel 11 zu direkten Zuspielen aus Spielfortsetzungen. Nenne alle drei ausdrücklich ausgenommenen Fälle und den Absatz. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "IFAB · Regel 11",
-    "sourceUrl": "https://www.theifab.com/laws/latest/offside/"
+    "sourceName": "IFAB · Regel 11 auf Deutsch",
+    "sourceUrl": "https://www.theifab.com/de/laws/latest/offside/"
   },
   {
     "id": 294,
@@ -807,8 +807,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Allgemein, Regeln & Geschichte",
     "difficulty": "schwer",
     "prompt": "Welche Spielfortsetzung erhält der Gegner nach den aktuell geltenden IFAB-Regeln, wenn ein Torwart den Ball im eigenen Strafraum ohne Behinderung länger als erlaubt mit Händen oder Armen kontrolliert? Recherchiere jetzt im Internet. Lies die am Spieltag wirksame IFAB-Regel 12 zur Ballkontrolle durch den Torhüter. Nenne Zeitgrenze, Art und Ort der Spielfortsetzung. Keine frühere Regelfassung. Antworte kurz auf Deutsch mit Ergebnis, Wert, Saison oder Regelausgabe, Datenstand und direktem Beleglink. Nenne alle Gleichplatzierten. Bei fehlenden oder widersprüchlichen Belegen antworte „offen“ mit Grund. Nicht raten.",
-    "sourceName": "IFAB · Regel 12",
-    "sourceUrl": "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
+    "sourceName": "IFAB · Regel 12 auf Deutsch",
+    "sourceUrl": "https://www.theifab.com/de/laws/latest/fouls-and-misconduct/"
   },
   {
     "id": 300,
@@ -816,8 +816,8 @@ export const dynamicQuestions: DynamicQuestion[] = [
     "category": "Allgemein, Regeln & Geschichte",
     "difficulty": "leicht",
     "prompt": "Welcher Verein gewann die zuletzt vollständig ausgetragene FIFA-Klub-Weltmeisterschaft der Männer? Recherchiere anhand aktueller offizieller FIFA-Quellen. Berücksichtige ausschließlich die FIFA Club World Cup und nicht den FIFA-Interkontinental-Pokal. Nenne den Sieger, das Turnierjahr, den Finalgegner, das Endergebnis und einen direkten Quellenlink. Antworte kurz und eindeutig auf Deutsch. Falls keine verlässlichen Daten verfügbar sind, rate nicht.",
-    "sourceName": "Offizielles FIFA-Klub-WM-Archiv",
-    "sourceUrl": "https://www.archives.fifa.com/fifa_club_world_cup"
+    "sourceName": "RSSSF · Klub-WM und Interkontinental-Pokal",
+    "sourceUrl": "https://rsssf.org/tablesf/fifawcc.html"
   }
 ];
 
