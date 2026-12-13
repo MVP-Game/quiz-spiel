@@ -33,40 +33,74 @@ export default async function QuestionPage({
 
       <div className="w-full max-w-md overflow-hidden rounded-2xl border border-[#dedfd7] bg-[#f5f4ed] shadow-sm">
 
-        {/* Kopfbereich mit Spielfeld */}
+        {/* Kopfbereich mit vollständigem Spielfeld */}
 
         <header className="relative overflow-hidden bg-[#163d30] px-6 py-8 text-center text-[#f5f4ed]">
 
           <svg
-            viewBox="0 0 360 125"
-            preserveAspectRatio="none"
-            className="pointer-events-none absolute inset-0 h-full w-full"
+            viewBox="0 0 340 166"
+            preserveAspectRatio="xMidYMid meet"
+            className="pointer-events-none absolute inset-0 h-full w-full opacity-15"
             fill="none"
-            stroke="white"
-            strokeWidth="1.2"
-            opacity="0.14"
+            stroke="currentColor"
+            strokeWidth="1.3"
             aria-hidden="true"
           >
-            <rect
-              x="12"
-              y="12"
-              width="336"
-              height="101"
-            />
+            {/* Außenlinien */}
+            <rect x="22" y="12" width="296" height="142" />
 
-            <path d="M180 12V113" />
+            {/* Mittellinie */}
+            <line x1="170" y1="12" x2="170" y2="154" />
 
+            {/* Mittelkreis */}
+            <circle cx="170" cy="83" r="23" />
+
+            {/* Anstoßpunkt */}
             <circle
-              cx="180"
-              cy="62.5"
-              r="36"
+              cx="170"
+              cy="83"
+              r="1.8"
+              fill="currentColor"
+              stroke="none"
             />
 
-            <path d="M12 35H58V90H12" />
-            <path d="M348 35H302V90H348" />
+            {/* Strafräume */}
+            <rect x="22" y="39" width="48" height="88" />
+            <rect x="270" y="39" width="48" height="88" />
 
-            <path d="M12 48H30V77H12" />
-            <path d="M348 48H330V77H348" />
+            {/* Fünfmeteräume */}
+            <rect x="22" y="62" width="16" height="42" />
+            <rect x="302" y="62" width="16" height="42" />
+
+            {/* Tore */}
+            <rect x="14" y="73" width="8" height="20" />
+            <rect x="318" y="73" width="8" height="20" />
+
+            {/* Elfmeterpunkte */}
+            <circle
+              cx="55"
+              cy="83"
+              r="1.8"
+              fill="currentColor"
+              stroke="none"
+            />
+            <circle
+              cx="285"
+              cy="83"
+              r="1.8"
+              fill="currentColor"
+              stroke="none"
+            />
+
+            {/* Strafraum-Teilkreise */}
+            <path d="M70 65.56 A23 23 0 0 1 70 100.44" />
+            <path d="M270 65.56 A23 23 0 0 0 270 100.44" />
+
+            {/* Eckviertelkreise */}
+            <path d="M22 18 A6 6 0 0 0 28 12" />
+            <path d="M312 12 A6 6 0 0 0 318 18" />
+            <path d="M22 148 A6 6 0 0 1 28 154" />
+            <path d="M312 154 A6 6 0 0 1 318 148" />
           </svg>
 
           <div

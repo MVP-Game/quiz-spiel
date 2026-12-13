@@ -41,18 +41,69 @@ export default function Home() {
     <main className="min-h-screen bg-[#F5F4ED] text-[#163D30]">
       <header className="relative overflow-hidden border-b-4 border-[#B39743] bg-[#163D30] px-6 py-12 text-center text-[#F5F4ED]">
         <svg
-          className="pointer-events-none absolute inset-0 h-full w-full opacity-10"
-          viewBox="0 0 400 150"
-          preserveAspectRatio="xMidYMid slice"
+          className="pointer-events-none absolute inset-0 h-full w-full opacity-15"
+          viewBox="0 0 340 166"
+          preserveAspectRatio="xMidYMid meet"
           fill="none"
           stroke="currentColor"
+          strokeWidth="1.3"
           aria-hidden="true"
         >
-          <rect x="10" y="10" width="380" height="130" />
-          <line x1="200" y1="10" x2="200" y2="140" />
-          <circle cx="200" cy="75" r="35" />
-          <rect x="10" y="35" width="65" height="80" />
-          <rect x="325" y="35" width="65" height="80" />
+          {/* Außenlinien */}
+          <rect x="22" y="12" width="296" height="142" />
+
+          {/* Mittellinie */}
+          <line x1="170" y1="12" x2="170" y2="154" />
+
+          {/* Mittelkreis */}
+          <circle cx="170" cy="83" r="23" />
+
+          {/* Anstoßpunkt */}
+          <circle
+            cx="170"
+            cy="83"
+            r="1.8"
+            fill="currentColor"
+            stroke="none"
+          />
+
+          {/* Strafräume */}
+          <rect x="22" y="39" width="48" height="88" />
+          <rect x="270" y="39" width="48" height="88" />
+
+          {/* Fünfmeteräume */}
+          <rect x="22" y="62" width="16" height="42" />
+          <rect x="302" y="62" width="16" height="42" />
+
+          {/* Tore */}
+          <rect x="14" y="73" width="8" height="20" />
+          <rect x="318" y="73" width="8" height="20" />
+
+          {/* Elfmeterpunkte */}
+          <circle
+            cx="55"
+            cy="83"
+            r="1.8"
+            fill="currentColor"
+            stroke="none"
+          />
+          <circle
+            cx="285"
+            cy="83"
+            r="1.8"
+            fill="currentColor"
+            stroke="none"
+          />
+
+          {/* Strafraum-Teilkreise */}
+          <path d="M70 65.56 A23 23 0 0 1 70 100.44" />
+          <path d="M270 65.56 A23 23 0 0 0 270 100.44" />
+
+          {/* Eckviertelkreise */}
+          <path d="M22 18 A6 6 0 0 0 28 12" />
+          <path d="M312 12 A6 6 0 0 0 318 18" />
+          <path d="M22 148 A6 6 0 0 1 28 154" />
+          <path d="M312 154 A6 6 0 0 1 318 148" />
         </svg>
 
         <div className="relative">
